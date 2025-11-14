@@ -1,0 +1,17 @@
+1212-12-12|manzana|Frutal|sur|pasto|cayu|123456789|50|carrera 27 #32b-40|Sí
+2006-06-12|mango|Frutal|norte|ipiales|cayu|123456789|50|carrera 27 #32b-40|Sí
+2010-08-12|fresa|Frutal|norte|ipiales|geanca|22334455|19|carrera 27 #32b-40|Sí
+2009-12-12|maiz|Hortaliza|sur|ipiales|ola|12345678|19|segsrtgtefgg|Sí
+1212-12-12|dasgfsfgdfg|Cereal|dsfsdfsd|fsgdfgrg|ola|12345678|19|segsrtgtefgg|No
+1212-12-12|wetrfwegrweqr|Cereal|ergeragtegrg|ergergterg|ola|12345678|19|segsrtgtefgg|Sí
+1212-12-12|mnIZ|Cereal|NORTE|dfhdhdth|fernanda|1234567|19|sdfsgfswferf|Sí
+1212-12-12|ola|Cereal|ola|ola|fernanda|1234567|19|sdfsgfswferf|No
+1212-12-12|srgddhdgh|Cereal|dfgdfgrf|dghdgf|fernanda|123456|18|sergdfhdfhfd|Sí
+1212-12-12|manzana|Cereal|sur|pasto|danna fernanda|1233193879|19|carrera 27 #32b-40|Sí
+1212-12-12|manzana|Cereal|norte|pasto|danna fernanda|1233193879|19|carrera 27 #32b-40|Sí
+1212-12-12|trigo|Cereal|norte|tuquerres|fernanda cardenas|1080835047|19|Corazon de jesus|Sí
+2002-05-12|Mango|Frutal|Noreste|tunja|fernanda cardenas|1080835047|19|Corazon de jesus|Sí
+1212-12-12|manzana|Frutal|sur|tumaco|Charlie Casanova|1080835047|19|carrera 27 #32b-40|Sí
+2025-11-17|Maiz|Cereal|clima humedo|Imues|Daniel|12345678|18|pasto barrio aranda|No
+2025-11-17|Maiz|Cereal|clima humedo|Imues|Daniel|12345678|18|pasto barrio aranda|No
+2025-11-22|Maiz|Cereal|clima humedo|Imues|fernanda|11111111|18|pasto barrio aranda|No
